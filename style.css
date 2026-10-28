@@ -23,7 +23,7 @@ html {
 
 body {
   font-family: var(--font-sans);
-  background-color: var(--color-bg-primary);
+  background-color: var(--color-navy-deep);
   color: var(--color-text-primary);
   min-height: 100vh;
   min-height: 100dvh;
@@ -36,18 +36,18 @@ body {
   line-height: 1.5;
 }
 
-/* Atmosfera Técnica Sutil (Grade de Engenharia + Luz Ambiental Calibrada) */
+/* Fotografia Industrial Oficial de Background (Padrão NEXUS) */
 .ambient-canvas {
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: 0;
   background-image:
-    radial-gradient(circle at 15% 8%, rgba(0, 93, 168, 0.065) 0%, transparent 45%),
-    radial-gradient(circle at 85% 18%, rgba(32, 186, 159, 0.065) 0%, transparent 45%),
-    linear-gradient(to right, rgba(12, 21, 54, 0.025) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(12, 21, 54, 0.025) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+    linear-gradient(180deg, rgba(12, 21, 54, 0.58) 0%, rgba(8, 13, 34, 0.78) 100%),
+    url('/bg-zentraflux.webp');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
 }
 
 /* Container Principal */
@@ -80,41 +80,21 @@ body {
 }
 
 .reveal-2 {
-  animation: fadeUpReveal 460ms var(--ease-out-expo) 100ms both;
+  animation: fadeUpReveal 460ms var(--ease-out-expo) 110ms both;
 }
 
 .reveal-3 {
-  animation: fadeUpReveal 460ms var(--ease-out-expo) 160ms both;
+  animation: fadeUpReveal 460ms var(--ease-out-expo) 180ms both;
 }
 
 .reveal-4 {
-  animation: fadeUpReveal 460ms var(--ease-out-expo) 220ms both;
-}
-
-.reveal-5 {
-  animation: fadeUpReveal 460ms var(--ease-out-expo) 280ms both;
+  animation: fadeUpReveal 460ms var(--ease-out-expo) 250ms both;
 }
 
 /* Ajustes Mobile (< 400px) */
 @media (max-width: 390px) {
   .blink-container {
     padding: var(--space-6) 14px var(--space-5);
-  }
-
-  .stats-card {
-    padding: 10px 4px;
-  }
-
-  .stat-item {
-    padding: 0 4px;
-  }
-
-  .stat-value {
-    font-size: 0.875rem;
-  }
-
-  .stat-label {
-    font-size: 0.675rem;
   }
 
   .cta-card {

@@ -8,7 +8,7 @@
   flex-direction: column;
   align-items: center;
   text-align: center;
-  margin-bottom: var(--space-5);
+  margin-bottom: var(--space-6);
 }
 
 .brand-logo-wrap {
@@ -20,97 +20,30 @@
 }
 
 .brand-logo {
-  width: clamp(190px, 52vw, 248px);
+  width: clamp(200px, 55vw, 268px);
   height: auto;
   display: block;
   object-fit: contain;
+  filter: drop-shadow(0 2px 12px rgba(0, 0, 0, 0.45));
 }
 
 .brand-tagline {
   font-family: var(--font-sans);
   font-size: var(--text-sm);
   line-height: 1.55;
-  color: var(--color-text-secondary);
+  color: rgba(255, 255, 255, 0.94);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75);
   max-width: 44ch;
-  font-weight: 400;
+  font-weight: 500;
   letter-spacing: -0.005em;
 }
 
-/* 2. BARRA DE INDICADORES TÉCNICOS (STATS BAR) */
-.stats-card {
-  width: 100%;
-  background: var(--color-surface);
-  border: 1px solid var(--color-border-hairline);
-  border-radius: var(--radius-md);
-  padding: var(--space-3) var(--space-2);
-  margin-bottom: var(--space-5);
-  box-shadow: var(--shadow-card);
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  align-items: center;
-  position: relative;
-  overflow: hidden;
-}
-
-.stats-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: linear-gradient(90deg, var(--color-penn-blue) 0%, var(--color-keppel-teal) 100%);
-}
-
-.stat-item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 0 var(--space-2);
-  position: relative;
-}
-
-.stat-item:not(:last-child)::after {
-  content: '';
-  position: absolute;
-  right: 0;
-  top: 15%;
-  height: 70%;
-  width: 1px;
-  background-color: var(--color-border-hairline);
-}
-
-.stat-value {
-  font-family: var(--font-display);
-  font-size: clamp(0.95rem, 2.8vw, 1.125rem);
-  font-weight: 700;
-  color: var(--color-navy-deep);
-  letter-spacing: -0.02em;
-  line-height: 1.2;
-  margin-bottom: 3px;
-  font-variant-numeric: tabular-nums;
-}
-
-.stat-value-accent {
-  color: var(--color-penn-blue);
-}
-
-.stat-label {
-  font-family: var(--font-sans);
-  font-size: 0.71875rem;
-  font-weight: 500;
-  color: var(--color-text-muted);
-  line-height: 1.25;
-}
-
-/* 3. PILHA DE BOTÕES DE AÇÃO (LINKS STACK) */
+/* 2. PILHA DE BOTÕES DE AÇÃO (LINKS STACK) */
 .links-stack {
   width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 11px;
   margin-bottom: var(--space-8);
 }
 
@@ -125,7 +58,7 @@
   background-color: var(--color-surface);
   border: 1px solid var(--color-border-hairline);
   border-radius: var(--radius-md);
-  box-shadow: var(--shadow-card);
+  box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.24), 0 2px 6px rgba(0, 0, 0, 0.12);
   text-decoration: none;
   color: var(--color-text-primary);
   transition:
@@ -139,7 +72,7 @@
 
 .cta-card:hover {
   transform: translateY(-2px);
-  box-shadow: var(--shadow-card-hover);
+  box-shadow: 0 14px 32px -4px rgba(0, 0, 0, 0.34), 0 4px 10px rgba(0, 0, 0, 0.16);
   border-color: var(--color-border-blue);
 }
 
@@ -148,7 +81,7 @@
 }
 
 .cta-card:focus-visible {
-  outline: 2px solid var(--color-penn-blue);
+  outline: 2px solid var(--color-keppel-teal);
   outline-offset: 2px;
 }
 
@@ -235,8 +168,8 @@
 /* Botão Principal (1. Fale com um especialista) — Destaque Navy + Keppel Teal */
 .cta-card--primary {
   background: linear-gradient(135deg, var(--color-navy-deep) 0%, var(--color-navy-secondary) 100%);
-  border-color: rgba(32, 186, 159, 0.35);
-  box-shadow: var(--shadow-cta-primary);
+  border-color: rgba(32, 186, 159, 0.45);
+  box-shadow: 0 10px 28px -4px rgba(0, 0, 0, 0.42), 0 0 20px rgba(32, 186, 159, 0.14);
 }
 
 .cta-card--primary::before {
@@ -250,16 +183,16 @@
 }
 
 .cta-card--primary .cta-icon-box {
-  background-color: rgba(32, 186, 159, 0.14);
+  background-color: rgba(32, 186, 159, 0.16);
   color: var(--color-keppel-teal);
-  border-color: rgba(32, 186, 159, 0.28);
+  border-color: rgba(32, 186, 159, 0.32);
 }
 
 .cta-card--primary:hover {
   border-color: var(--color-keppel-teal);
   box-shadow:
-    0 12px 26px -4px rgba(12, 21, 54, 0.34),
-    0 4px 10px -2px rgba(32, 186, 159, 0.18);
+    0 14px 32px -4px rgba(0, 0, 0, 0.5),
+    0 0 24px rgba(32, 186, 159, 0.24);
 }
 
 .cta-card--primary:hover .cta-icon-box {
@@ -273,11 +206,11 @@
 }
 
 .cta-card--primary .cta-subtitle {
-  color: rgba(255, 255, 255, 0.72);
+  color: rgba(255, 255, 255, 0.78);
 }
 
 .cta-card--primary .cta-arrow {
-  color: rgba(255, 255, 255, 0.78);
+  color: rgba(255, 255, 255, 0.85);
 }
 
 .cta-card--primary:hover .cta-arrow {
@@ -287,8 +220,8 @@
 
 /* Botão Secundário Destacado (2. Seja um licenciado) */
 .cta-card--featured {
-  background: linear-gradient(180deg, #FFFFFF 0%, #F7FBFC 100%);
-  border-color: rgba(0, 93, 168, 0.22);
+  background: #FFFFFF;
+  border-color: rgba(0, 93, 168, 0.25);
 }
 
 .cta-card--featured::before {
@@ -312,7 +245,7 @@
   color: #FFFFFF;
 }
 
-/* 4. SEÇÃO CARROSSEL DE SEGMENTOS (PADRÃO NEXUS 3D DECK) */
+/* 3. SEÇÃO CARROSSEL DE SEGMENTOS (PADRÃO NEXUS 3D DECK) */
 .segments-section {
   width: 100%;
   margin-bottom: var(--space-8);
@@ -331,7 +264,7 @@
 .section-divider {
   width: 36px;
   height: 2px;
-  background: linear-gradient(90deg, var(--color-penn-blue), var(--color-keppel-teal));
+  background: linear-gradient(90deg, var(--color-savoy-blue), var(--color-keppel-teal));
   margin-bottom: var(--space-2);
   border-radius: var(--radius-xs);
 }
@@ -340,7 +273,8 @@
   font-family: var(--font-display);
   font-size: clamp(0.9375rem, 2.6vw, 1.0625rem);
   font-weight: 700;
-  color: var(--color-navy-deep);
+  color: #FFFFFF;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75);
   text-transform: uppercase;
   letter-spacing: 0.03em;
   line-height: 1.35;
@@ -351,7 +285,8 @@
 .section-subtitle {
   font-family: var(--font-sans);
   font-size: var(--text-xs);
-  color: var(--color-text-muted);
+  color: rgba(255, 255, 255, 0.82);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
   line-height: 1.4;
 }
 
@@ -409,24 +344,24 @@
   transform: translate3d(0, 0, 0) scale(1);
   opacity: 1;
   z-index: 10;
-  box-shadow: var(--shadow-carousel-active);
-  border-color: rgba(0, 93, 168, 0.22);
+  box-shadow: 0 20px 44px -8px rgba(0, 0, 0, 0.42), 0 4px 14px rgba(0, 0, 0, 0.2);
+  border-color: rgba(255, 255, 255, 0.6);
   pointer-events: auto;
 }
 
 .segment-card.is-prev {
   transform: translate3d(-24%, 0, -90px) rotateY(10deg) scale(0.9);
-  opacity: 0.55;
+  opacity: 0.68;
   z-index: 5;
-  filter: brightness(0.94);
+  filter: brightness(0.9);
   pointer-events: auto;
 }
 
 .segment-card.is-next {
   transform: translate3d(24%, 0, -90px) rotateY(-10deg) scale(0.9);
-  opacity: 0.55;
+  opacity: 0.68;
   z-index: 5;
-  filter: brightness(0.94);
+  filter: brightness(0.9);
   pointer-events: auto;
 }
 
@@ -545,8 +480,9 @@
   height: 36px;
   border-radius: var(--radius-sm);
   background-color: var(--color-surface);
-  border: 1px solid var(--color-border-strong);
+  border: 1px solid rgba(255, 255, 255, 0.4);
   color: var(--color-navy-deep);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -559,9 +495,9 @@
 }
 
 .carousel-btn:hover {
-  background-color: var(--color-navy-deep);
-  border-color: var(--color-navy-deep);
-  color: #FFFFFF;
+  background-color: var(--color-keppel-teal);
+  border-color: var(--color-keppel-teal);
+  color: var(--color-navy-deep);
 }
 
 .carousel-btn:active {
@@ -569,7 +505,7 @@
 }
 
 .carousel-btn:focus-visible {
-  outline: 2px solid var(--color-penn-blue);
+  outline: 2px solid var(--color-keppel-teal);
   outline-offset: 2px;
 }
 
@@ -583,7 +519,7 @@
   width: 16px;
   height: 4px;
   border-radius: var(--radius-xs);
-  background-color: rgba(12, 21, 54, 0.16);
+  background-color: rgba(255, 255, 255, 0.34);
   border: none;
   padding: 0;
   cursor: pointer;
@@ -594,14 +530,14 @@
 
 .carousel-bar.is-active {
   width: 28px;
-  background-color: var(--color-penn-blue);
+  background-color: var(--color-keppel-teal);
 }
 
-/* 5. RODAPÉ OFICIAL & ASSINATURA BMK (SEM TEXTO "DESENVOLVIDO POR") */
+/* 4. RODAPÉ OFICIAL & ASSINATURA BMK (SEM TEXTO "DESENVOLVIDO POR") */
 .site-footer {
   width: 100%;
   padding-top: var(--space-5);
-  border-top: 1px solid var(--color-border-hairline);
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -622,27 +558,31 @@
   border: none;
   padding: 2px 4px;
   font-family: var(--font-sans);
-  font-size: 0.75rem;
-  color: var(--color-text-muted);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75);
   cursor: pointer;
   transition: color var(--transition-fast);
 }
 
 .footer-legal-btn:hover {
-  color: var(--color-navy-deep);
+  color: var(--color-keppel-teal);
   text-decoration: underline;
 }
 
 .footer-sep {
-  color: rgba(12, 21, 54, 0.2);
+  color: rgba(255, 255, 255, 0.45);
   font-size: 0.75rem;
   user-select: none;
 }
 
 .footer-copy {
   font-family: var(--font-sans);
-  font-size: 0.75rem;
-  color: var(--color-text-muted);
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.88);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.75);
   line-height: 1.4;
 }
 
@@ -653,7 +593,7 @@
   margin-top: var(--space-1);
   padding: 6px 10px;
   border-radius: var(--radius-sm);
-  opacity: 0.82;
+  opacity: 0.9;
   transition: opacity var(--transition-fast), transform var(--transition-fast);
 }
 
@@ -663,13 +603,14 @@
 }
 
 .bmk-logo {
-  height: 22px;
+  height: 26px;
   width: auto;
   display: block;
   object-fit: contain;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.35));
 }
 
-/* 6. MODAIS LEGAIS (<dialog>) */
+/* 5. MODAIS LEGAIS (<dialog>) */
 .legal-dialog {
   width: min(92vw, 520px);
   max-height: 82vh;
@@ -679,12 +620,12 @@
   border-radius: var(--radius-lg);
   background-color: var(--color-surface);
   color: var(--color-text-primary);
-  box-shadow: 0 24px 48px -12px rgba(12, 21, 54, 0.28);
+  box-shadow: 0 24px 48px -12px rgba(12, 21, 54, 0.45);
   overflow: hidden;
 }
 
 .legal-dialog::backdrop {
-  background-color: rgba(12, 21, 54, 0.55);
+  background-color: rgba(12, 21, 54, 0.65);
   backdrop-filter: blur(4px);
 }
 
