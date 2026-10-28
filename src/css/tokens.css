@@ -1,0 +1,82 @@
+/* ==========================================================================
+   DESIGN TOKENS — ZENTRAFLUX ENERGIA INTELIGENTE (BLINK)
+   Paleta oficial extraída do Brand Guide e Site Zentraflux
+   ========================================================================== */
+
+:root {
+  /* Cores de Fundo e Superfície (Light Mode Industrial Limpo) */
+  --color-bg-primary: #F3F6F8;
+  --color-bg-elevated: #FFFFFF;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #EBF0F4;
+  --color-surface-hover: #F8FAFC;
+
+  /* Cores da Marca Zentraflux */
+  --color-navy-deep: #0C1536;      /* Cor oficial da tipografia da logo */
+  --color-navy-secondary: #16204A; /* Tom secundário institucional */
+  --color-penn-blue: #005DA8;      /* Penn Blue — Manual da Marca */
+  --color-savoy-blue: #00AEED;     /* Savoy Blue — Manual da Marca */
+  --color-keppel-teal: #20BA9F;    /* Keppel Teal — Destaque energético */
+  --color-keppel-light: #DAFFED;   /* Mint suave para fundos técnicos */
+
+  /* Hierarquia de Texto (Contraste WCAG AAA/AA) */
+  --color-text-primary: #0C1536;
+  --color-text-secondary: #3B4963;
+  --color-text-muted: #64748B;
+  --color-text-on-dark: #FFFFFF;
+
+  /* Bordas e Divisores */
+  --color-border-hairline: rgba(12, 21, 54, 0.08);
+  --color-border-strong: rgba(12, 21, 54, 0.15);
+  --color-border-accent: rgba(32, 186, 159, 0.45);
+  --color-border-blue: rgba(0, 93, 168, 0.28);
+
+  /* Tipografia */
+  --font-display: 'Asap', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Escala Fluida */
+  --text-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --text-sm: clamp(0.8125rem, 0.79rem + 0.18vw, 0.875rem);
+  --text-base: clamp(0.9375rem, 0.9rem + 0.2vw, 1rem);
+  --text-lg: clamp(1.0625rem, 1.01rem + 0.25vw, 1.15rem);
+  --text-xl: clamp(1.1875rem, 1.1rem + 0.4vw, 1.35rem);
+
+  /* Espaçamento (Grid 8pt) */
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 0.75rem;  /* 12px */
+  --space-4: 1rem;     /* 16px */
+  --space-5: 1.25rem;  /* 20px */
+  --space-6: 1.5rem;   /* 24px */
+  --space-8: 2rem;     /* 32px */
+  --space-10: 2.5rem;  /* 40px */
+
+  /* Raios de Borda Arquiteturais (Zero Pills — proibido 9999px) */
+  --radius-xs: 2px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 14px;
+
+  /* Sombras Calibradas */
+  --shadow-card:
+    0 1px 2px rgba(12, 21, 54, 0.04),
+    0 6px 16px -4px rgba(12, 21, 54, 0.06);
+  --shadow-card-hover:
+    0 4px 10px -2px rgba(12, 21, 54, 0.07),
+    0 14px 28px -6px rgba(12, 21, 54, 0.11);
+  --shadow-cta-primary:
+    0 8px 20px -4px rgba(12, 21, 54, 0.28),
+    0 2px 6px -1px rgba(12, 21, 54, 0.16);
+  --shadow-carousel-active:
+    0 16px 36px -8px rgba(12, 21, 54, 0.16),
+    0 4px 12px -2px rgba(12, 21, 54, 0.08);
+
+  /* Transições */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-smooth: 360ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout */
+  --container-max: 520px;
+}

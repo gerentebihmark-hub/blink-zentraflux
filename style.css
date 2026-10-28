@@ -1,0 +1,174 @@
+@import './src/css/tokens.css';
+@import './src/css/components.css';
+
+/* ==========================================================================
+   BASE, LAYOUT & RESPONSIVIDADE — ZENTRAFLUX BLINK
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow-x: hidden;
+  position: relative;
+  line-height: 1.5;
+}
+
+/* Atmosfera Técnica Sutil (Grade de Engenharia + Luz Ambiental Calibrada) */
+.ambient-canvas {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    radial-gradient(circle at 15% 8%, rgba(0, 93, 168, 0.065) 0%, transparent 45%),
+    radial-gradient(circle at 85% 18%, rgba(32, 186, 159, 0.065) 0%, transparent 45%),
+    linear-gradient(to right, rgba(12, 21, 54, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(12, 21, 54, 0.025) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 32px 32px, 32px 32px;
+}
+
+/* Container Principal */
+.blink-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-4) var(--space-6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Animação de Entrada Escalonada */
+@keyframes fadeUpReveal {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-1 {
+  animation: fadeUpReveal 460ms var(--ease-out-expo) 40ms both;
+}
+
+.reveal-2 {
+  animation: fadeUpReveal 460ms var(--ease-out-expo) 100ms both;
+}
+
+.reveal-3 {
+  animation: fadeUpReveal 460ms var(--ease-out-expo) 160ms both;
+}
+
+.reveal-4 {
+  animation: fadeUpReveal 460ms var(--ease-out-expo) 220ms both;
+}
+
+.reveal-5 {
+  animation: fadeUpReveal 460ms var(--ease-out-expo) 280ms both;
+}
+
+/* Ajustes Mobile (< 400px) */
+@media (max-width: 390px) {
+  .blink-container {
+    padding: var(--space-6) 14px var(--space-5);
+  }
+
+  .stats-card {
+    padding: 10px 4px;
+  }
+
+  .stat-item {
+    padding: 0 4px;
+  }
+
+  .stat-value {
+    font-size: 0.875rem;
+  }
+
+  .stat-label {
+    font-size: 0.675rem;
+  }
+
+  .cta-card {
+    padding: 12px 13px;
+    min-height: 64px;
+  }
+
+  .cta-left {
+    gap: 11px;
+  }
+
+  .cta-icon-box {
+    width: 38px;
+    height: 38px;
+  }
+
+  .carousel-viewport {
+    height: 352px;
+  }
+
+  .segment-card {
+    width: 88%;
+    height: 338px;
+  }
+}
+
+/* Ajustes Desktop (>= 768px) */
+@media (min-width: 768px) {
+  .blink-container {
+    padding: var(--space-10) var(--space-6) var(--space-8);
+  }
+
+  .carousel-viewport {
+    height: 374px;
+  }
+
+  .segment-card {
+    width: 364px;
+    height: 356px;
+  }
+
+  .segment-media {
+    height: 186px;
+  }
+}
+
+/* Respeito estrito a prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
